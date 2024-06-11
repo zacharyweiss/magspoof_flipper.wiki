@@ -14,7 +14,7 @@ Alternatively (using a WebSerial-compatible browser such as Chrome), go to [http
 git clone https://github.com/zacharyweiss/magspoof_flipper
 cd magspoof_flipper
 ```
-2. Install and configure [UFBT](https://github.com/flipperdevices/flipperzero-ufbt) (if not already installed)
+2. Install and configure [uFBT](https://github.com/flipperdevices/flipperzero-ufbt) (if not already installed)
 3. Connect Flipper over USB; build and launch
 ```
 ufbt
